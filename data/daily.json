@@ -1,7 +1,7 @@
 {
-  "day_number": 365,
-  "rotation_day": 365,
-  "generated_date": "2026-12-31",
+  "day_number": 1,
+  "rotation_day": 366,
+  "generated_date": "2027-01-01",
   "learn": [
     {
       "level": "beginner",
